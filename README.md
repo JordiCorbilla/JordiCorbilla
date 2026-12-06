@@ -16,6 +16,10 @@ I have also completed advanced specializations in [IBM RAG and Agentic AI](https
 
 I use this space to share projects across **quantitative finance**, **AI**, **developer tooling**, and **applied machine learning**. If you only look at one project, start with **[RiskOptima](https://github.com/JordiCorbilla/RiskOptima)**.
 
+**[Kaggle Competitions Expert](https://www.kaggle.com/jordicorbilla)**
+- 🥉 [ARC Prize 2026 (ARC-AGI-3)](https://www.kaggle.com/competitions/arc-prize-2026-arc-agi-3) — Bronze medal
+- 🥉 [Biohub: Cell Tracking During Development](https://www.kaggle.com/competitions/biohub-cell-tracking-during-development/writeups/biohub-solution-controlled-experiments-for-detect) — Bronze medal
+
 ## Flagship Projects
 
 The projects that best represent how I combine quantitative thinking with production engineering.
