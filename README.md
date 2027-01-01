@@ -50,6 +50,17 @@ A rolling selection of newer work across quantitative platforms, language models
   <a href="https://github.com/JordiCorbilla/dotnet-low-latency-playbook"><img src="./assets/cards/dotnet-low-latency-playbook.svg" alt=".NET Low-Latency Playbook" width="49%" /></a>
 </p>
 
+## Autonomous AI Builds
+
+Experiments in **fully autonomous software engineering using locally hosted AI coding agents**. I provide the creative brief and high-level requirements; the agent independently turns them into working applications, making implementation decisions and generating the original source code without manual coding or cloud-hosted model inference.
+
+<p align="center">
+  <a href="https://github.com/JordiCorbilla/moon_garden"><img src="./assets/cards/moon-garden.svg" alt="Moon Garden — autonomously built 2D game" width="49%" /></a>
+  <a href="https://github.com/JordiCorbilla/glowfall"><img src="./assets/cards/glowfall.svg" alt="Glowfall — autonomously built falling-gem puzzle" width="49%" /></a>
+</p>
+
+These projects explore the capabilities and limitations of local LLMs, agentic development workflows, and end-to-end autonomous application generation.
+
 ## More Quant Finance, AI & Engineering
 
 <p align="center">
