@@ -59,6 +59,10 @@ Experiments in **fully autonomous software engineering using locally hosted AI c
   <a href="https://github.com/JordiCorbilla/glowfall"><img src="./assets/cards/glowfall.svg" alt="Glowfall — autonomously built falling-gem puzzle" width="49%" /></a>
 </p>
 
+<p align="center">
+  <a href="https://github.com/JordiCorbilla/GravityZero"><img src="./assets/cards/gravity-zero.svg" alt="GravityZero — autonomously built 2D space exploration game" width="49%" /></a>
+</p>
+
 These projects explore the capabilities and limitations of local LLMs, agentic development workflows, and end-to-end autonomous application generation.
 
 ## More Quant Finance, AI & Engineering
